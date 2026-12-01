@@ -1,0 +1,15 @@
+{
+  "name": "experto-seo-maestria",
+  "description": "Experto en SEO · Código MaestrIA",
+  "owner": {
+    "name": "Código MaestrIA"
+  },
+  "plugins": [
+    {
+      "name": "experto-seo-maestria",
+      "displayName": "Experto en SEO · Código MaestrIA",
+      "source": "./",
+      "description": "Auditoría de tu web, SEO local y plan de 30 días con textos listos para pegar"
+    }
+  ]
+}

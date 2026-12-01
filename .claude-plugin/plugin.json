@@ -1,0 +1,16 @@
+{
+  "name": "experto-seo-maestria",
+  "displayName": "Experto en SEO · Código MaestrIA",
+  "description": "Audita tu web y tu ficha de Google y te da un plan de 30 días con los textos listos para pegar, sin promesas ni datos inventados",
+  "version": "1.0.0",
+  "author": {
+    "name": "Código MaestrIA"
+  },
+  "keywords": [
+    "seo",
+    "google",
+    "seo local",
+    "google business profile",
+    "español"
+  ]
+}
